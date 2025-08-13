@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Large model files
+Models/
+
+# Tensorflow and other large libraries
+*.h5
+*.pkl
+*.pyd
+*.dll
+
+# IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local development settings
+.env
+.vscode/
